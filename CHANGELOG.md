@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/gruz0/over-engineered/compare/v1.1.0...v1.2.0) (2026-12-15)
+
+
+### Features
+
+* add a favicon that shows what the app does ([#4](https://github.com/gruz0/over-engineered/issues/4)) ([c6c20e7](https://github.com/gruz0/over-engineered/commit/c6c20e733f808af595b666ec7db0d023f2ae8b33))
+
 ## [1.1.0](https://github.com/gruz0/over-engineered/compare/v1.0.0...v1.1.0) (2026-12-15)
 
 
