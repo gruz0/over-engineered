@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* The app is always phosphor-on-black; keep the canvas dark under overscroll too. */
+html,
+body {
+  background-color: #070a07;
+  color-scheme: dark;
+}

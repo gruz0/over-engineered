@@ -1,0 +1,25 @@
+import { OverEngineered } from './components/over-engineered'
+import { AUTHOR_URL, REPOSITORY_URL } from './lib/site'
+
+export default function App() {
+  return (
+    <div className="flex min-h-screen flex-col bg-[#070a07] text-[#4af626]">
+      <main className="flex-1">
+        <OverEngineered />
+      </main>
+
+      <footer className="px-4 pb-8 text-center font-mono text-xs text-[#5f8f50]">
+        <p>
+          Built by{' '}
+          <a href={AUTHOR_URL} className="text-[#4af626] underline underline-offset-2 transition hover:opacity-70">
+            Alexander Kadyrov
+          </a>{' '}
+          ·{' '}
+          <a href={REPOSITORY_URL} className="text-[#4af626] underline underline-offset-2 transition hover:opacity-70">
+            Source on GitHub
+          </a>
+        </p>
+      </footer>
+    </div>
+  )
+}
