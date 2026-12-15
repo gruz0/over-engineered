@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64">
   <title>Over-Engineered?</title>
-  <rect width="64" height="64" rx="14" fill="#070a07"/>
-  <rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="#33502c" stroke-width="2"/>
-  <polyline points="16,22 30,32 16,42" fill="none" stroke="#4af626" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
-  <line x1="36" y1="44" x2="50" y2="44" stroke="#ffb000" stroke-width="5" stroke-linecap="square"/>
+  <rect width="64" height="64" rx="16" fill="#070a07"/>
+  <path d="M40.50 38.37L44.94 39.48L44.02 44.02L39.49 43.30L36.87 47.60L39.56 51.31L35.94 54.19L32.93 50.74L28.15 52.34L27.83 56.91L23.21 56.79L23.12 52.21L18.43 50.37L15.25 53.67L11.78 50.60L14.66 47.03L12.25 42.61L7.69 43.09L7.01 38.51L11.50 37.63L12.51 32.70L8.71 30.13L11.12 26.18L15.13 28.40L19.07 25.26L17.81 20.86L22.20 19.38L23.85 23.66L28.88 23.79L30.74 19.60L35.05 21.30L33.57 25.63L37.34 28.97L41.46 26.96L43.67 31.02L39.75 33.39Z" fill="#4af626" fill-rule="evenodd"/>
+  <circle cx="26" cy="38" r="6.5" fill="#070a07"/>
+  <path d="M54.80 16.22L57.86 16.28L57.86 19.72L54.80 19.78L53.25 22.99L55.12 25.42L52.43 27.57L50.47 25.21L47.00 26.00L46.26 28.98L42.90 28.21L43.53 25.21L40.75 22.99L37.96 24.26L36.46 21.16L39.20 19.78L39.20 16.22L36.46 14.84L37.96 11.74L40.75 13.01L43.53 10.79L42.90 7.79L46.26 7.02L47.00 10.00L50.47 10.79L52.43 8.43L55.12 10.58L53.25 13.01Z" fill="#ffb000"/>
+  <circle cx="47" cy="18" r="3.4" fill="#070a07"/>
 </svg>
