@@ -1,5 +1,5 @@
 import { OverEngineered } from './components/over-engineered'
-import { AUTHOR_URL, REPOSITORY_URL } from './lib/site'
+import { AUTHOR_URL, REPOSITORY_URL, SAY42_URL } from './lib/site'
 
 export default function App() {
   return (
@@ -18,6 +18,13 @@ export default function App() {
           <a href={REPOSITORY_URL} className="text-[#4af626] underline underline-offset-2 transition hover:opacity-70">
             Source on GitHub
           </a>
+        </p>
+        <p className="mt-2">
+          Also by Alexander:{' '}
+          <a href={SAY42_URL} className="text-[#4af626] underline underline-offset-2 transition hover:opacity-70">
+            Say42
+          </a>
+          , post on social media every day, even when your week gets busy.
         </p>
       </footer>
     </div>
