@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/gruz0/over-engineered/compare/v1.2.0...v1.2.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* add the Google Search Console verification file ([#7](https://github.com/gruz0/over-engineered/issues/7)) ([8789760](https://github.com/gruz0/over-engineered/commit/878976056efb459d7369233a65226ff1c91c9994))
+
 ## [1.2.0](https://github.com/gruz0/over-engineered/compare/v1.1.0...v1.2.0) (2026-12-15)
 
 
