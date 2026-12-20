@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.2](https://github.com/gruz0/over-engineered/compare/v1.2.1...v1.2.2) (2026-12-20)
+
+
+### Bug Fixes
+
+* make the app usable by keyboard, screen reader and on narrow screens ([#9](https://github.com/gruz0/over-engineered/issues/9)) ([954a98c](https://github.com/gruz0/over-engineered/commit/954a98cbb18dd8588c76ad4869b164849a7bbbe8))
+
 ## [1.2.1](https://github.com/gruz0/over-engineered/compare/v1.2.0...v1.2.1) (2026-12-19)
 
 
