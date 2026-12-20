@@ -61,13 +61,13 @@ DESCRIBE it in prose ─┘                                         ├─▶  "
 
 **Shipped:**
 
-- Grouped tech checklist (43 items in six groups) plus a "signs of restraint" group of de-escalators. Each row shows its points badge; the joke note shows inline on desktop and as the hover title.
-- **Presets** — one-click stacks that load and judge immediately: `todo-app-on-k8s`, `seed-stage-unicorn`, `hello-world-enterprise`, and `the-grown-up` (the sane contrast, de-escalators only).
+- Grouped tech checklist (43 items in six groups) plus a "signs of restraint" group of de-escalators. Each row is a checkbox with its points badge and joke note; on narrow screens the note sits under the label.
+- **Presets** — one-click stacks that load and judge immediately: `todo-app-on-k8s`, `seed-stage-unicorn`, `hello-world-enterprise`, and `the-grown-up` (the sane contrast, de-escalators only). A preset (or `clear`) that replaces your own ticks or text leaves a `restore previous stack` button on the form.
 - Free-text textarea (600-char limit) with a character counter and live "n buzzwords detected" / "n signs of restraint" counts, matched against the same map.
 - `./analyze --stack` button, disabled until something is ticked or typed.
 - ~3.2s, 12-stage streaming analysis log.
 - Verdict view: score, ASCII gauge, status badge + tier headline, typewriter roast, "what you actually need" list, and the itemized receipt.
-- **Itemized receipt** (`$ cat scoring.log`) — per-item points, joke notes on desktop, a `TOTAL` row, and a clamp easter egg ("we ran out of scale" / "restraint floored it at zero").
+- **Itemized receipt** (`$ cat scoring.log`) — per-item points and joke notes, a `TOTAL` row, and a clamp easter egg ("we ran out of scale" / "restraint floored it at zero").
 - **Copy ascii** — a plain-text monospace report for pasting into Slack/Discord.
 - Share-to-X / share-to-Threads intents, `./analyze --edit`, and the footer disclaimer + services CTA.
 - **Typewriter roast reveal** — types the roast out char-by-char; shows it at once under reduced motion.
@@ -107,7 +107,7 @@ Single client component, `view` state machine: `form` → `thinking` → `result
 
 **Empty/guard states:** the analyze button is disabled with nothing ticked or typed. If nothing over-engineered was found (no tech items ticked or matched — e.g. gibberish text, or only de-escalators), the verdict is tier 1 with: "I can't find anything alarming in here. Suspicious. Either you're sane or you're hiding the Kafka."
 
-**Responsive:** verify at 390px — the checklist drops to one column, action buttons stack full-width, the score and headline scale down, joke notes hide, wide content (the man page) scrolls inside its box, no horizontal page overflow.
+**Responsive:** verify at 390px — the checklist drops to one column, action buttons stack full-width, the score and headline scale down, joke notes move under their labels, the man page header and footer wrap, no horizontal page overflow.
 
 ---
 
