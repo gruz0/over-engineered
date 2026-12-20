@@ -9,6 +9,7 @@ export const BG = '#070a07'
 export const PANEL = '#0c110c'
 export const GREEN = '#4af626' // primary phosphor
 export const DIM = '#5f8f50' // dimmed green — comments / secondary text
+export const LABEL = '#9bbf8c' // unchecked tool names
 export const FAINT = '#33502c' // borders / inactive
 export const AMBER = '#ffb000' // WARN
 const RED = '#ff4136' // CRIT

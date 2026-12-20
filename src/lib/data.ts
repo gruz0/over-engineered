@@ -480,8 +480,9 @@ export const GROUP_LABELS: { key: Group; label: string }[] = [
 ]
 
 // ── `man over-engineered` easter egg ────────────────────────────────────────
-export const MAN_HEADER = 'OVER-ENGINEERED(1)          General Commands Manual          OVER-ENGINEERED(1)'
-export const MAN_FOOTER = 'Alex Kadyrov                       2026                       OVER-ENGINEERED(1)'
+// Left, centre and right columns, so a narrow screen can wrap them.
+export const MAN_HEADER = ['OVER-ENGINEERED(1)', 'General Commands Manual', 'OVER-ENGINEERED(1)']
+export const MAN_FOOTER = ['Alex Kadyrov', '2026', 'OVER-ENGINEERED(1)']
 
 export const MAN_SECTIONS: { heading: string; body: string[] }[] = [
   {
